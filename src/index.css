@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "@fontsource/atkinson-hyperlegible/400.css";
+@import "@fontsource/atkinson-hyperlegible/700.css";
+
+/* Brand colors. These meet WCAG AA contrast on white. */
+@theme {
+  --font-sans: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --color-ink: #14232a;
+  --color-sub: #46585f;
+  --color-soft: #f2f6f5;
+  --color-brand: #0f5257;
+  --color-danger: #a61b1b;
+  --color-ok: #1e6b3a;
+}
+
+body { font-size: 18px; color: var(--color-ink); }
+/* visible keyboard focus everywhere */
+:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
