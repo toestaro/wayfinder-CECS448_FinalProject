@@ -1,6 +1,7 @@
 # Wayfinder Access (React) – CECS 448 Assignment 4
 
-**Project:** Accessible Autonomous Public Transportation System · **Group 7** (Jaden Carroll, Tara Nguyen, Dorian Zelaya)
+**Project:** Accessible Autonomous Public Transportation System
+**Group 7** (Jaden Carroll, Tara Nguyen, Dorian Zelaya)
 
 Front-end only rider app built from our Figma screens. There is **no backend, database, live API or real calling**. All data is fictional and held in React state, so a page refresh resets the demo.
 
@@ -31,10 +32,10 @@ npm run preview    # test the production build locally
 |---|---|---|---|
 | **1 Trip planning (routine)** | Home | Favorite or search > Plan > Accommodations (select or Skip) > Routes (loading; first load fails, then Try again) > pick route | Ride with vehicle, ETA, pickup, accommodations |
 | **2 Route-change recovery (high-stress)** | Ride | Simulate route disruption (or tap Arrive at destination to finish the routine trip) > Route changed > Reroute > pick stop (or Request assistance > Confirm new plan, or Keep current route, or Cancel ride with confirmation) > Route updated > Arrive | Updated Ride, then Arrived, trip saved to Recents |
-| **3 Privacy (optional)** | Account | Edit accommodations > Save, or Delete accommodation data (confirm) | Confirmation message, empty state |
+| **3 Privacy ** | Account | Edit accommodations > Save, or Delete accommodation data (confirm) | Confirmation message, empty state |
 
 **Simulated states:** loading spinner, error with retry, empty search and empty profile states, alert and success boxes, toasts, assistant "typing".
-**Out of scope / labeled:** voice search (not built), real calling and messaging (buttons show a "simulated" message), payment (read-only), live vehicle data. Buttons marked "(demo)" exist only to trigger scripted events.
+**Out of scope / labeled:** real calling and messaging (buttons show a "simulated" message), payment (read-only), "live" vehicle data. Buttons marked "(demo)" exist only to trigger scripted events.
 
 ## Accessibility
 18px base text, 52px touch targets, visible focus outline, labeled inputs, real checkboxes, focus moves to each screen title, `role="alert"`/`status` live regions, dialog closes with Esc, alerts use a bold title plus a thick bar (not color alone), reduced-motion respected.
@@ -52,4 +53,4 @@ Search opens a real Plan screen; the alert explains the disruption and has no cl
 7. Account > Edit > Save; Delete data > confirm > empty state.
 8. Keyboard only through tests 1 and 4.
 
-Testing was informal group testing, not a formal usability study.
+
