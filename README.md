@@ -1,6 +1,7 @@
 # Wayfinder Access (React) – CECS 448 Assignment 4
 
 **Project:** Accessible Autonomous Public Transportation System
+
 **Group 7** (Jaden Carroll, Tara Nguyen, Dorian Zelaya)
 
 Front-end only rider app built from our Figma screens. There is **no backend, database, live API or real calling**. All data is fictional and held in React state, so a page refresh resets the demo.
